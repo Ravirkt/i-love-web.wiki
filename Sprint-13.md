@@ -7,4 +7,5 @@ Persoonlijke leervragen:
 - sprintplanning
 Sprintplanning uitgevoerd met teamgenoten en portflow bewijs voor het issueboard en teamafspraken ingevoerd
 
-
+Thuis:
+Experimenteren met sveltekit
