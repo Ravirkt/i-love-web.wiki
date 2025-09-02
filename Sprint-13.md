@@ -9,3 +9,9 @@ Sprintplanning uitgevoerd met teamgenoten en portflow bewijs voor het issueboard
 
 Thuis:
 Experimenteren met sveltekit
+
+Dinsdag 2 september 2025
+- met team gezeten om een design te maken en issues aangemaakt in de projectboard.
+
+Thuis:
+Begin maken eerste issue en verder experimenteren met sveltekit
